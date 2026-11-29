@@ -3355,5 +3355,23 @@
     "date": "2021-11-03",
     "matched_keyword": "요양",
     "link": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_W2O1T1R1L0G1G1D0O1G5P4V7V9W1A1"
+  },
+  {
+    "source": "국회 발의 법률안",
+    "id": "assembly-PRC_V1M5D0J9Y2W5V1Q5R5T9V0M0G2B1B5",
+    "title": "영유아보육법 일부개정법률안",
+    "org": "의원",
+    "date": "2015-09-25",
+    "matched_keyword": "영유아보육법",
+    "link": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_V1M5D0J9Y2W5V1Q5R5T9V0M0G2B1B5"
+  },
+  {
+    "source": "국회 발의 법률안",
+    "id": "assembly-PRC_V1M1C0O4K1O1G1R1Q2X0W4T7J2B3B4",
+    "title": "노인복지법 일부개정법률안",
+    "org": "의원",
+    "date": "2011-04-11",
+    "matched_keyword": "노인복지",
+    "link": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_V1M1C0O4K1O1G1R1Q2X0W4T7J2B3B4"
   }
 ]
