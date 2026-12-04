@@ -3373,5 +3373,23 @@
     "date": "2011-04-11",
     "matched_keyword": "노인복지",
     "link": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_V1M1C0O4K1O1G1R1Q2X0W4T7J2B3B4"
+  },
+  {
+    "source": "국회 발의 법률안",
+    "id": "assembly-PRC_U2U6C0D1B1C2A1Z4Z3H4H1F0H9F8F3",
+    "title": "노인장기요양보험법 일부개정법률안",
+    "org": "의원",
+    "date": "2026-02-02",
+    "matched_keyword": "요양",
+    "link": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_U2U6C0D1B1C2A1Z4Z3H4H1F0H9F8F3"
+  },
+  {
+    "source": "국회 발의 법률안",
+    "id": "assembly-PRC_V0B8O1B1W2M8S2U1S2V5I2U4O1E3F0",
+    "title": "노인복지법 일부개정법률안",
+    "org": "의원",
+    "date": "2008-11-28",
+    "matched_keyword": "노인복지",
+    "link": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_V0B8O1B1W2M8S2U1S2V5I2U4O1E3F0"
   }
 ]
