@@ -3391,5 +3391,32 @@
     "date": "2008-11-28",
     "matched_keyword": "노인복지",
     "link": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_V0B8O1B1W2M8S2U1S2V5I2U4O1E3F0"
+  },
+  {
+    "source": "국회 발의 법률안",
+    "id": "assembly-PRC_V2N1L0F9F0K1C1B6R5Z1Q1W2W9M3T8",
+    "title": "사회복지사업법 일부개정법률안",
+    "org": "의원",
+    "date": "2021-09-06",
+    "matched_keyword": "사회복지",
+    "link": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_V2N1L0F9F0K1C1B6R5Z1Q1W2W9M3T8"
+  },
+  {
+    "source": "국회 발의 법률안",
+    "id": "assembly-PRC_V2K3W1X1R2W1Z1F8Z4K4X2A5T0Z9E1",
+    "title": "영유아보육법 일부개정법률안(대안)",
+    "org": "위원장",
+    "date": "2024-01-08",
+    "matched_keyword": "영유아보육법",
+    "link": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_V2K3W1X1R2W1Z1F8Z4K4X2A5T0Z9E1"
+  },
+  {
+    "source": "국회 발의 법률안",
+    "id": "assembly-PRC_V2N1B0M4B1F5Q1O6Z4C9P0T2L4B6V6",
+    "title": "사회복지사업법 일부개정법률안",
+    "org": "의원",
+    "date": "2021-04-15",
+    "matched_keyword": "사회복지",
+    "link": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_V2N1B0M4B1F5Q1O6Z4C9P0T2L4B6V6"
   }
 ]
