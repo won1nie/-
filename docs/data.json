@@ -3427,5 +3427,50 @@
     "date": "2020-06-04",
     "matched_keyword": "요양",
     "link": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_V2Q0D0O6P0D4Q1Y2F0J9S0F9P4J8O3"
+  },
+  {
+    "source": "국회 발의 법률안",
+    "id": "assembly-PRC_W1V6E0V9Q2T1B2N1D1Q3O1U5Q2X0V9",
+    "title": "학교급식법 일부개정법률안",
+    "org": "의원",
+    "date": "2016-09-21",
+    "matched_keyword": "급식",
+    "link": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_W1V6E0V9Q2T1B2N1D1Q3O1U5Q2X0V9"
+  },
+  {
+    "source": "국회 발의 법률안",
+    "id": "assembly-PRC_W1V7N0P3R2J2M1Q0V5Z3J1A4S4E8P1",
+    "title": "사회복지사업법 일부개정법률안",
+    "org": "의원",
+    "date": "2017-03-22",
+    "matched_keyword": "사회복지",
+    "link": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_W1V7N0P3R2J2M1Q0V5Z3J1A4S4E8P1"
+  },
+  {
+    "source": "국회 발의 법률안",
+    "id": "assembly-PRC_W1V7X1R1W2U3F1R8A3U0W3V0D3T5O2",
+    "title": "영유아보육법 일부개정법률안(대안)",
+    "org": "위원장",
+    "date": "2018-11-14",
+    "matched_keyword": "영유아보육법",
+    "link": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_W1V7X1R1W2U3F1R8A3U0W3V0D3T5O2"
+  },
+  {
+    "source": "국회 발의 법률안",
+    "id": "assembly-PRC_W1W0J1N0H0W1I1L7G4C9J5Y4O4N9C4",
+    "title": "식품위생법 일부개정법률안",
+    "org": "의원",
+    "date": "2010-10-01",
+    "matched_keyword": "식품위생",
+    "link": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_W1W0J1N0H0W1I1L7G4C9J5Y4O4N9C4"
+  },
+  {
+    "source": "국회 발의 법률안",
+    "id": "assembly-PRC_W1W1N0R5O2K5L1Y8L3C2Z5T2L2G2Y5",
+    "title": "식품위생법 일부개정법률안",
+    "org": "의원",
+    "date": "2011-05-25",
+    "matched_keyword": "식품위생",
+    "link": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_W1W1N0R5O2K5L1Y8L3C2Z5T2L2G2Y5"
   }
 ]
