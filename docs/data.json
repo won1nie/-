@@ -3472,5 +3472,41 @@
     "date": "2011-05-25",
     "matched_keyword": "식품위생",
     "link": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_W1W1N0R5O2K5L1Y8L3C2Z5T2L2G2Y5"
+  },
+  {
+    "source": "국회 발의 법률안",
+    "id": "assembly-PRC_U2D0N0J9O0Z9C1B5T2Q1L4X3A1B0H6",
+    "title": "식품위생법 일부개정법률안",
+    "org": "의원",
+    "date": "2020-09-09",
+    "matched_keyword": "식품위생",
+    "link": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_U2D0N0J9O0Z9C1B5T2Q1L4X3A1B0H6"
+  },
+  {
+    "source": "국회 발의 법률안",
+    "id": "assembly-PRC_U2E0M0U9Y1B4L1D4E0Z2T1P6Z6A1I5",
+    "title": "식품위생법 일부개정법률안",
+    "org": "의원",
+    "date": "2020-09-14",
+    "matched_keyword": "식품위생",
+    "link": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_U2E0M0U9Y1B4L1D4E0Z2T1P6Z6A1I5"
+  },
+  {
+    "source": "국회 발의 법률안",
+    "id": "assembly-PRC_U2C5D1B2B0A9A1Z1H1H8G4G1E9F2D4",
+    "title": "돌봄자 지원에 관한 법률안",
+    "org": "의원",
+    "date": "2025-12-23",
+    "matched_keyword": "돌봄",
+    "link": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_U2C5D1B2B0A9A1Z1H1H8G4G1E9F2D4"
+  },
+  {
+    "source": "국회 발의 법률안",
+    "id": "assembly-PRC_W1T6O0W9G0X5Y1N1G4U9F2P4G7P0G6",
+    "title": "학교급식법 일부개정법률안",
+    "org": "의원",
+    "date": "2016-09-05",
+    "matched_keyword": "급식",
+    "link": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_W1T6O0W9G0X5Y1N1G4U9F2P4G7P0G6"
   }
 ]
