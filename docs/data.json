@@ -3535,5 +3535,32 @@
     "date": "2020-12-02",
     "matched_keyword": "식품위생",
     "link": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_W2M0V1X1Y2F5M1X1N1T5H1T9U0M2M4"
+  },
+  {
+    "source": "국회 발의 법률안",
+    "id": "assembly-PRC_V0U8H1Y0C0W2P1D8I1R4Z1I1F5V2K8",
+    "title": "식품위생법 일부개정법률안",
+    "org": "의원",
+    "date": "2008-10-02",
+    "matched_keyword": "식품위생",
+    "link": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_V0U8H1Y0C0W2P1D8I1R4Z1I1F5V2K8"
+  },
+  {
+    "source": "국회 발의 법률안",
+    "id": "assembly-PRC_V0U9L0Y1V1J2B1I7B5R2I5P6E3J4I3",
+    "title": "노인복지법 일부개정법률안",
+    "org": "의원",
+    "date": "2009-01-12",
+    "matched_keyword": "노인복지",
+    "link": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_V0U9L0Y1V1J2B1I7B5R2I5P6E3J4I3"
+  },
+  {
+    "source": "국회 발의 법률안",
+    "id": "assembly-PRC_V1A7H0L9O0L1V1P4G4U3L5D8B6Q2O0",
+    "title": "노인복지법 일부개정법률안",
+    "org": "의원",
+    "date": "2017-09-01",
+    "matched_keyword": "노인복지",
+    "link": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_V1A7H0L9O0L1V1P4G4U3L5D8B6Q2O0"
   }
 ]
